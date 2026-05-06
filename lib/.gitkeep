@@ -1,0 +1,2 @@
+# Drop optional JMeter plugin JARs here (e.g. jmeter-plugins-manager.jar).
+# Anything in this directory is copied to JMeter's lib/ext on CI.

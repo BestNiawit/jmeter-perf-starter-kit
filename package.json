@@ -1,0 +1,21 @@
+{
+  "name": "jmeter-perf-starter-kit",
+  "version": "1.0.0",
+  "description": "JMeter performance testing starter kit — config-driven, supports VUs and RPS load models, GitLab CI ready",
+  "scripts": {
+    "test:smoke":         "ENV=dev ./scripts/run.sh smoke",
+    "test:load":          "ENV=dev ./scripts/run.sh load",
+    "test:stress":        "ENV=dev ./scripts/run.sh stress",
+
+    "test:dev":           "ENV=dev ./scripts/run.sh load",
+    "test:staging":       "ENV=staging ./scripts/run.sh load",
+    "test:prod":          "ENV=prod ./scripts/run.sh load",
+
+    "test:rps":           "LOAD_MODEL=rps ./scripts/run.sh load",
+    "test:vus":           "LOAD_MODEL=vus ./scripts/run.sh load",
+
+    "mock":               "node mock/server.js"
+  },
+  "keywords": ["jmeter", "performance", "load-testing", "stress-testing", "starter-kit"],
+  "license": "MIT"
+}

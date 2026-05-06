@@ -1,0 +1,23 @@
+# JMeter
+*.jtl
+*.log
+jmeter.log
+
+# Reports (auto-generated)
+reports/results-*/
+reports/dashboard-*/
+reports/*.html
+reports/*.csv
+
+# Local properties / overrides
+config/local.properties
+*.local.properties
+
+# Node (mock server)
+node_modules/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
